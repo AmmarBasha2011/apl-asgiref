@@ -1,0 +1,20 @@
+{
+  "name": "asgiref",
+  "package": "asgiref",
+  "version": "1.0.0",
+  "title": "مكتبة asgiref للغة APL",
+  "description": "مكتبة asgiref للغة APL. كلمات عربية للغة APL تلف حزمة asgiref.",
+  "entry": "asgiref_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "asgiref"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "asgiref"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-asgiref"
+}
