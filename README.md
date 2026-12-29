@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة asgiref للغة APL
 
 مكتبة asgiref للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `asgiref`.
